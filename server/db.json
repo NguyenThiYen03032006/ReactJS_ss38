@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "id": "3",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925,
+      "category": "Novel"
+    },
+    {
+      "id": "4",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "year": 1988,
+      "category": "Science"
+    },
+    {
+      "id": "6",
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "year": 1951,
+      "category": "Novel"
+    }
+  ]
+}
